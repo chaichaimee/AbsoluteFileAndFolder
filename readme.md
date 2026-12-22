@@ -1,90 +1,174 @@
-<div align="center">
+![NVDA Logo](https://www.nvaccess.org/files/nvda/documentation/userGuide/images/nvda.ico)
 
-<img src="https://www.nvaccess.org/files/nvda/documentation/userGuide/images/nvda.ico" alt="NVDA Logo" width="120">
+# AbsoluteFileAndFolder
 
-# Absolute File and Folder
+Save your favorite files and folders once, then open any of them in seconds, from anywhere.
 
-Instant shortcut management, intelligent path detection, and automatic restart restoration for your essential files and folders in NVDA.
+**author:** chai chaimee
 
-**author:** chai chaimee  
 **url:** https://github.com/chaichaimee/AbsoluteFileAndFolder
-
-</div>
 
 ## Introduction
 
-**Absolute File and Folder** is a powerful productivity add-on for the NVDA screen reader designed to simplify access to your frequently used files and directories. By integrating directly with Windows Explorer, the add-on enables screen reader users to instantly capture selected file or folder paths, organize shortcuts, search history, launch executables with administrator privileges, and automatically restore active folders after a computer reboot.
+AbsoluteFileAndFolder gives you a personal shortcut list for the files and folders you use most. While you are in Windows Explorer, you capture the file or folder you are standing on, give it a name of your choice, and it is saved. From then on, one key press brings up your list, wherever you are on the computer, and you open any saved item without browsing through drives and folders again.
 
-### Hot Keys
+Your saved items are organized into categories, can be pinned to the top, filtered by file type, searched by name, and reordered. The add-on also remembers what you opened recently, can run programs as administrator, and can reopen your folders automatically after you restart your computer.
 
-> **Windows+Backspace**  
-> Single Tap : Open Absolute Folders  
-> Double Tap : Open Absolute Files
+## Hot Keys
 
-> **Smart Tap & Foreground Logic:**  
-> • A single press within 400ms triggers the Folders manager, while pressing twice within 400ms triggers the Files manager.  
-> • If the requested manager is already open on screen, pressing the hotkey brings the active window directly to the foreground and focuses the saved item list without recreating the window.  
-> • Switching between Folders and Files automatically closes the active dialog before opening the selected one.
+**Windows+Backspace**
+
+- Single Tap : Open Absolute Folders
+- Double Tap : Open Absolute Files
+
+If the dialog you ask for is already open, it is brought to the front instead of being opened a second time.
+
+### Inside the Dialogs
+
+**Escape**
+
+- Close the dialog
+
+**Delete**
+
+- Remove the selected item from your saved list (with confirmation)
+
+**Alt+N**
+
+- Turn the display of the pin label on or off
+
+**Shift+Up Arrow / Shift+Down Arrow**
+
+- Move the selected saved item up or down (available when the order is set to Custom order)
+
+**Enter** (or double-click)
+
+- Open the selected item
 
 ## Features
 
-### 1. Intelligent Windows Explorer Context Capture
+### Absolute Folders and Absolute Files
 
-When you trigger the add-on while browsing in Windows Explorer, it automatically inspects the active shell window via COM automation to retrieve the path of the currently selected file or directory.
+The add-on has two separate managers. **Absolute Folders** holds your saved folders, and **Absolute Files** holds your saved files. Each one has two tabs: **Saved** (your own list) and **Recent** (the last 20 items you opened).
 
-**How it works step-by-step:**
+Both dialogs close by themselves after 15 seconds without any activity, with a short low beep, so they never stay in your way.
 
-1. Navigate to any file or folder in Windows Explorer.
-2. Press **Windows+Backspace** (Single Tap for Folders, Double Tap for Files).
-3. Press the **Add** button in the dialog. The add-on pre-fills the prompt with the filename or folder name from Explorer, allowing you to save it instantly with custom display names.
+### Saving a File or Folder
 
-### 2. Absolute Folders Management
+The add-on reads the item you are on in Windows Explorer at the moment you press the hot key. In Absolute Folders it captures the folder that is currently open in Explorer. In Absolute Files it captures the file that currently has focus in Explorer.
 
-Efficiently organize and access your primary folder directories with dedicated control options:
+**Example:** you are inside *D:\Projects\Reports* in Explorer and want a quick way back to it.
 
-* **Saved Folders Tab:** Bookmark essential directories. Options include Add, Edit (rename), Remove, Pin/Unpin to top, and custom item reordering (Move Up / Move Down).
-* **Recent Folders Tab:** Tracks up to 20 recently accessed folders for quick navigation. History can be cleared at any time.
-* **Flexible Sorting & View Options:** Sort folders by Custom order, Ascending (a-z), or Descending (z-a). Check the *Show paths* option to view full directory paths alongside folder names.
+1. Press **Windows+Backspace** once to open Absolute Folders.
+2. Activate the **Add** button (Alt+A).
+3. Type a display name, or accept the suggested name, which is the folder name.
+4. Press **Enter**. The folder is saved in the current category.
 
-### 3. Automatic Folder Restoration on System Restart
+Saving a file works the same way: select the file in Explorer, press **Windows+Backspace** twice, then use **Add**.
 
-Never lose your working context after restarting your PC.
+If a name is already used in the same category, you are told and nothing is overwritten. If you opened the dialog from somewhere other than Explorer, there is nothing to capture, and the Add button reports that no folder or file is selected in Explorer.
 
-**Step-by-step logic:**
+### Opening Items
 
-1. Enable the checkbox **Remember and open folders automatically on restart** in the Absolute Folders dialog.
-2. When you open folders through the add-on, they are registered in the auto-open list.
-3. The add-on monitors system uptime via Windows API (`GetTickCount64`). Upon detecting a system reboot, NVDA automatically reopens all remembered folders in Windows Explorer sequentially (staggered with a 1000ms initial delay + 500ms spacing) once NVDA starts up.
-4. Manage or delete folders from the auto-open startup list directly via the list context menu or the **Delete** key.
+Select an item and press **Enter**, double-click it, or use the **Open** button (Alt+O). The dialog closes and the folder opens in Windows Explorer, or the file opens in its default program. Every item you open is added to the Recent tab, with the newest first.
 
-### 4. Absolute Files Management & Category Filtering
+You can also open items directly from the Recent tab. Items that no longer exist on disk are not opened.
 
-Organize, search, and launch individual files with built-in category filters:
+### Search
 
-* **Filter Type Dropdown:** Quickly filter your saved or recent file lists by file type:
-  * **All:** Display all saved files.
-  * **Audio:** .mp3, .wav, .flac, .m4a, .ogg
-  * **Video:** .mp4, .mkv, .avi, .mov
-  * **Document:** .pdf, .docx, .txt, .xlsx, .pptx
-  * **Code:** .py, .cpp, .java, .js, .html, .css
-  * **Exe:** .exe, .bat, .cmd, .msi
-* **Run as Administrator:** Right-click (or press Application key) on any executable or script file (.exe, .bat, .cmd, .msi) in the list and select *Run as Administrator* to launch it with elevated administrative privileges.
+Each tab has a **Search** box. Type part of a name and the list narrows to the matching items. After you stop typing, NVDA announces how many matches were found, or how many folders or files are in the list when the box is empty.
 
-### 5. Accessible Search with Real-Time Audio Feedback
+### Categories
 
-Type into the search field on either the Saved or Recent tabs to instantly filter results. The screen reader automatically announces matching results (e.g., *"3 matches found"* or *"12 files found"*) after a 500ms typing pause.
+Categories let you group your saved items, for example Work, Music or Tax. Every list starts with a category called **All**, which cannot be renamed or deleted. The category you used last is selected the next time you open the dialog.
 
-### 6. Auto-Dismiss Inactivity Timer
+Open the context menu of the **Category** box (Applications key or Shift+F10) to use these commands:
 
-Dialogs stay on top for quick interaction but automatically close after 15 seconds of inactivity to keep your screen unburdened.
+- **Add Category** : create a new category.
+- **Edit Category** : rename the selected category.
+- **Delete Category** : delete the selected category together with everything saved in it (with confirmation). You can also press **Delete** while the Category box is focused.
+- **Open All Folders in Category** (in Absolute Files: **Open All Files in Category**) : open every folder or file in the category in one go.
 
-> **Note:** A gentle low beep plays when the dialog automatically times out. Any key press, mouse movement, or context menu interaction resets the 15-second timer.
+**Example: open a whole workspace at once.**
 
-### 7. Automatic Configuration Migration
+1. Save all the folders of one project in a category named after the project.
+2. Open Absolute Folders and select that category.
+3. Open the context menu of the Category box and choose **Open All Folders in Category**.
+4. Confirm the question that shows how many folders will be opened.
+5. The dialog closes and every folder of the category opens one after another.
 
-Upgrading from previous versions is seamless. On startup, configuration files (`AbsoluteFiles.json` and `AbsoluteFolders.json`) are automatically migrated into a dedicated user folder (`%NVDA_CONFIG%/ChaiChaimee/AbsoluteFileAndFloder/`).
+Items that no longer exist are skipped, and if nothing in the category can be opened you are told so.
 
-<div align="center">
+To move a saved item to a different category, open its context menu, choose **Move to category**, and pick the target category. The item keeps its pin. If the target category already has an item with the same name, the move is refused.
+
+### Pin to Top
+
+Open the context menu of a saved item and choose **Pin to top** to keep it at the top of its category. Choose **Unpin** to release it. Pinned items are announced with the word "pin" after their name. The **Show Pin** check box (Alt+N) turns this spoken label on or off.
+
+### Sorting and Custom Order
+
+The sort box offers three choices:
+
+- **Custom order** : your own order.
+- **Ascending, a-z**
+- **Descending z-a**
+
+Pinned items always stay above the others. With Custom order selected, press **Shift+Up Arrow** or **Shift+Down Arrow** on a saved item to move it, or use **Move Up** and **Move Down** in its context menu. A pinned item moves only among the pinned items, and an unpinned item moves only among the unpinned ones. NVDA says when an item cannot move further.
+
+### Rename and Remove
+
+Use **Edit** (Alt+E) to give a saved item a new display name. Use **Remove** (Alt+R) or the **Delete** key to remove it from your list after confirming. Only the shortcut is removed; the real file or folder on your disk is never touched.
+
+### Show Paths (Absolute Folders)
+
+In Absolute Folders, the **Show paths** check box (Alt+S) adds the full location of each item to the list, next to its name.
+
+### Filter by File Type (Absolute Files)
+
+Absolute Files has a **Filter Type** box at the top. It applies to both the Saved and the Recent tabs. The choices are:
+
+- **All** : every file.
+- **Audio** : mp3, wav, flac, m4a, ogg
+- **Video** : mp4, mkv, avi, mov
+- **Document** : pdf, docx, txt, xlsx, pptx
+- **Code** : py, cpp, java, js, html, css
+- **Exe** : exe, bat, cmd, msi
+
+### Run as Administrator (Absolute Files)
+
+For programs and scripts (exe, bat, cmd, msi), the context menu of an item, in the Saved tab or the Recent tab, offers **Run as Administrator**.
+
+1. Select the program in your list.
+2. Open its context menu (Applications key or Shift+F10).
+3. Choose **Run as Administrator**.
+4. Confirm the Windows security prompt if it appears. The dialog closes and the program starts with administrator rights.
+
+### Recent Items
+
+The Recent tab keeps your last 20 opened items, newest first, and the same item is never listed twice. Use **Clear History** to empty the list after confirming. In Absolute Files you can also open the context menu of a recent file and choose **Remove from Recent** to drop a single entry.
+
+### Restore Folders After Restart (Absolute Folders)
+
+At the bottom of Absolute Folders is the check box **Remember and open folders automatically on restart**. When it is on, the folders you save or open are remembered, and after you restart Windows, NVDA reopens them for you a few seconds after it starts, one after another.
+
+When the check box is on, a list of the remembered folders is shown below it. To take one out, select it and press **Delete** (or use its context menu and choose **Delete**), then confirm.
+
+**Example:**
+
+1. Open Absolute Folders and turn on **Remember and open folders automatically on restart**.
+2. Open the folders you work in during the day.
+3. Restart your computer.
+4. After NVDA has started, your folders open again by themselves.
+
+Folders are reopened only after a real restart of the computer, not each time NVDA is restarted. Removing a saved folder from your list also removes it from this list.
+
+### Open Explorer Maximized (Absolute Folders)
+
+The check box **Open Explorer maximized** (Alt+M) makes each Explorer window that the add-on opens fill the screen, and NVDA says "maximized" when this happens. It is on by default. If the xPlorer add-on is also running, the add-on follows the maximize setting of xPlorer instead.
+
+### Your Data Is Kept Safe
+
+Your saved lists and settings are stored in your NVDA configuration folder, inside *ChaiChaimee\AbsoluteFileAndFolder*. If you used an earlier version of the add-on, your saved files and folders are carried over automatically the first time the new version starts. The old copy is deleted only after the new copy has been checked, so your lists are never lost during the move.
 
 ## Support Me
 
@@ -94,6 +178,4 @@ If this tool has made your life easier, consider fueling the next update with a 
 
 Your support means the world. Let's build something great together
 
-&copy; 2026 Chai Chaimee NVDA Add-on Released under GNU GPL
-
-</div>
+© 2026 Chai Chaimee NVDA Add-on Released under GNU GPL

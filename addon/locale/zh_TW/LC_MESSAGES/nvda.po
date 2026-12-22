@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: AbsoluteFileAndFolder 2026.11.0\n"
+"Project-Id-Version: AbsoluteFileAndFolder 2027.1.0\n"
 "Report-Msgid-Bugs-To: chaicm75@gmail.com\n"
-"POT-Creation-Date: 2026-10-30 06:42+0700\n"
+"POT-Creation-Date: 2026-12-12 15:14+0700\n"
 "PO-Revision-Date: \n"
 "Last-Translator: chaiBot and Malee Yamazaki\n"
 "Language-Team: Chinese (Traditional)\n"
@@ -12,47 +12,47 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: ChaiBot Addon\n"
 
-#: AbsoluteFile.py:474
-#: AbsoluteFolder.py:528
+#: AbsoluteFile.py:478
+#: AbsoluteFolder.py:532
 msgid "&Add"
 msgstr "&新增"
 
-#: AbsoluteFile.py:584
-#: AbsoluteFolder.py:750
+#: AbsoluteFile.py:592
+#: AbsoluteFolder.py:763
 msgid "&Add Category"
 msgstr "新增分類(&A)"
 
-#: AbsoluteFile.py:586
-#: AbsoluteFolder.py:752
+#: AbsoluteFile.py:594
+#: AbsoluteFolder.py:765
 msgid "&Delete Category"
 msgstr "刪除分類(&D)"
 
-#: AbsoluteFile.py:475
-#: AbsoluteFolder.py:530
+#: AbsoluteFile.py:479
+#: AbsoluteFolder.py:534
 msgid "&Edit"
 msgstr "&編輯"
 
-#: AbsoluteFile.py:585
-#: AbsoluteFolder.py:751
+#: AbsoluteFile.py:593
+#: AbsoluteFolder.py:764
 msgid "&Edit Category"
 msgstr "編輯分類 (&E)"
 
-#: AbsoluteFile.py:913
-#: AbsoluteFolder.py:1026
+#: AbsoluteFile.py:957
+#: AbsoluteFolder.py:1071
 msgid "&Move to category"
 msgstr "移動至分類(&M)"
 
-#: AbsoluteFile.py:506
-#: AbsoluteFolder.py:529
+#: AbsoluteFile.py:513
+#: AbsoluteFolder.py:533
 msgid "&Open"
 msgstr "&開啟"
 
-#: AbsoluteFile.py:476
-#: AbsoluteFolder.py:531
+#: AbsoluteFile.py:480
+#: AbsoluteFolder.py:535
 msgid "&Remove"
 msgstr "&移除"
 
-#: AbsoluteFolder.py:539
+#: AbsoluteFolder.py:543
 msgid "&Show paths"
 msgstr "&顯示路徑"
 
@@ -69,154 +69,168 @@ msgstr "絕對檔案"
 msgid "Absolute Folders"
 msgstr "絕對資料夾"
 
-#: AbsoluteFile.py:677
+#: AbsoluteFile.py:685
 msgid "Are you sure you want to delete category '{}' and all its files?"
 msgstr "確定要刪除類別「{}」及其所有檔案嗎？"
 
-#: AbsoluteFolder.py:847
+#: AbsoluteFolder.py:860
 msgid "Are you sure you want to delete category '{}' and all its folders?"
 msgstr "確定要刪除類別「{}」及其所有資料夾嗎？"
 
-#: AbsoluteFile.py:498
-#: AbsoluteFolder.py:547
+#: AbsoluteFile.py:505
+#: AbsoluteFolder.py:555
 msgid "Ascending, a-z"
 msgstr "遞增 (a-z)"
 
-#: AbsoluteFile.py:663
-#: AbsoluteFolder.py:833
+#: AbsoluteFile.py:1013
+#: AbsoluteFile.py:1025
+#: AbsoluteFolder.py:1115
+#: AbsoluteFolder.py:1127
+msgid "Cannot move down."
+msgstr "無法下移。"
+
+#: AbsoluteFile.py:1013
+#: AbsoluteFile.py:1025
+#: AbsoluteFolder.py:1115
+#: AbsoluteFolder.py:1127
+msgid "Cannot move up."
+msgstr "無法上移。"
+
+#: AbsoluteFile.py:671
+#: AbsoluteFolder.py:846
 msgid "Category '{}' already exists or invalid."
 msgstr "分類「{}」已存在或名稱無效。"
 
-#: AbsoluteFile.py:636
-#: AbsoluteFolder.py:806
+#: AbsoluteFile.py:644
+#: AbsoluteFolder.py:819
 msgid "Category already exists or invalid."
 msgstr "分類已存在或名稱無效。"
 
-#: AbsoluteFile.py:464
-#: AbsoluteFolder.py:503
+#: AbsoluteFile.py:468
+#: AbsoluteFolder.py:507
 msgid "Category:"
 msgstr "類別："
 
-#: AbsoluteFile.py:493
-#: AbsoluteFolder.py:523
+#: AbsoluteFile.py:497
+#: AbsoluteFolder.py:527
 msgid "Clear History"
 msgstr "清除歷史記錄"
 
-#: AbsoluteFile.py:849
-#: AbsoluteFolder.py:1080
+#: AbsoluteFile.py:893
+#: AbsoluteFolder.py:1131
 msgid "Clear history?"
 msgstr "清除歷史記錄？"
 
-#: AbsoluteFile.py:498
-#: AbsoluteFolder.py:547
+#: AbsoluteFile.py:505
+#: AbsoluteFolder.py:555
 msgid "Custom order"
 msgstr "自訂排序"
 
-#: AbsoluteFile.py:895
-#: AbsoluteFolder.py:640
-#: AbsoluteFolder.py:1008
+#: AbsoluteFile.py:939
+#: AbsoluteFolder.py:649
+#: AbsoluteFolder.py:1053
 msgid "Delete"
 msgstr "刪除"
 
-#: AbsoluteFile.py:498
-#: AbsoluteFolder.py:547
+#: AbsoluteFile.py:505
+#: AbsoluteFolder.py:555
 msgid "Descending z-a"
 msgstr "遞減 (z-a)"
 
-#: AbsoluteFile.py:894
-#: AbsoluteFolder.py:1007
+#: AbsoluteFile.py:938
+#: AbsoluteFolder.py:1052
 msgid "Edit"
 msgstr "編輯"
 
-#: AbsoluteFile.py:790
-#: AbsoluteFolder.py:890
+#: AbsoluteFile.py:834
+#: AbsoluteFolder.py:935
 msgid "Enter display name"
 msgstr "輸入顯示名稱"
 
-#: AbsoluteFile.py:625
-#: AbsoluteFolder.py:795
+#: AbsoluteFile.py:633
+#: AbsoluteFolder.py:808
 msgid "Enter new category name:"
 msgstr "請輸入新分類名稱："
 
-#: AbsoluteFile.py:650
-#: AbsoluteFolder.py:820
+#: AbsoluteFile.py:658
+#: AbsoluteFolder.py:833
 msgid "Enter new name for category '{}':"
 msgstr "請輸入分類「{}」的新名稱："
 
-#: AbsoluteFile.py:685
-#: AbsoluteFolder.py:855
+#: AbsoluteFile.py:693
+#: AbsoluteFolder.py:868
 msgid "Failed to delete category."
 msgstr "刪除分類失敗。"
 
-#: AbsoluteFile.py:702
+#: AbsoluteFile.py:710
 msgid "Failed to move file. It may already exist in the target category."
 msgstr "移動檔案失敗。它可能已經存在於目標類別中。"
 
-#: AbsoluteFolder.py:871
+#: AbsoluteFolder.py:884
 msgid "Failed to move folder. It may already exist in the target category."
 msgstr "移動資料夾失敗。它可能已經存在於目標類別中。"
 
-#: AbsoluteFile.py:490
+#: AbsoluteFile.py:494
 msgid "File Name"
 msgstr "檔案名稱"
 
-#: AbsoluteFile.py:444
+#: AbsoluteFile.py:448
 msgid "Filter Type:"
 msgstr "篩選類型："
 
-#: AbsoluteFolder.py:520
-#: AbsoluteFolder.py:563
+#: AbsoluteFolder.py:524
+#: AbsoluteFolder.py:571
 msgid "Folder Name"
 msgstr "資料夾名稱"
 
-#: AbsoluteFile.py:900
-#: AbsoluteFolder.py:1013
-msgid "Move Down"
-msgstr "向下移動"
+#: AbsoluteFile.py:944
+#: AbsoluteFolder.py:1058
+msgid "Move Down (Shift+Down Arrow)"
+msgstr "向下移動 (Shift+向下鍵)"
 
-#: AbsoluteFile.py:899
-#: AbsoluteFolder.py:1012
-msgid "Move Up"
-msgstr "向上移動"
+#: AbsoluteFile.py:943
+#: AbsoluteFolder.py:1057
+msgid "Move Up (Shift+Up Arrow)"
+msgstr "向上移動 (Shift+向上鍵)"
 
-#: AbsoluteFile.py:469
-#: AbsoluteFolder.py:508
+#: AbsoluteFile.py:473
+#: AbsoluteFolder.py:512
 msgid "Name"
 msgstr "名稱"
 
-#: AbsoluteFile.py:644
-#: AbsoluteFile.py:671
-#: AbsoluteFolder.py:814
-#: AbsoluteFolder.py:841
+#: AbsoluteFile.py:652
+#: AbsoluteFile.py:679
+#: AbsoluteFolder.py:827
+#: AbsoluteFolder.py:854
 msgid "No category selected."
 msgstr "未選取任何分類。"
 
-#: AbsoluteFile.py:783
+#: AbsoluteFile.py:827
 msgid "No file selected in Explorer to add."
 msgstr "未在檔案總管中選取要新增的檔案。"
 
-#: AbsoluteFile.py:602
+#: AbsoluteFile.py:610
 msgid "No files to open in this category."
 msgstr "此類別中沒有可開啟的檔案。"
 
-#: AbsoluteFolder.py:883
+#: AbsoluteFolder.py:928
 msgid "No folder selected in Explorer to add."
 msgstr "未在檔案總管中選取要新增的資料夾。"
 
-#: AbsoluteFolder.py:768
+#: AbsoluteFolder.py:781
 msgid "No folders to open in this category."
 msgstr "此類別中沒有可開啟的資料夾。"
 
-#: AbsoluteFile.py:911
-#: AbsoluteFolder.py:1024
+#: AbsoluteFile.py:955
+#: AbsoluteFolder.py:1069
 msgid "No other categories"
 msgstr "沒有其他類別"
 
-#: AbsoluteFile.py:588
+#: AbsoluteFile.py:596
 msgid "Open &All Files in Category"
 msgstr "開啟此類別中的所有檔案(&A)"
 
-#: AbsoluteFolder.py:754
+#: AbsoluteFolder.py:767
 msgid "Open &All Folders in Category"
 msgstr "開啟此類別中的所有資料夾(&A)"
 
@@ -224,108 +238,123 @@ msgstr "開啟此類別中的所有資料夾(&A)"
 msgid "Open Absolute Folders (single tap) or Absolute Files (double tap). If the target dialog is already open, brings it to the front instead of reopening it."
 msgstr "開啟絕對資料夾 (單擊) 或絕對檔案 (雙擊)。如果目標對話方塊已經開啟，則將其帶至最前面而不是重新開啟。"
 
-#: AbsoluteFolder.py:543
+#: AbsoluteFolder.py:551
 msgid "Open Explorer &maximized"
 msgstr "以最大化開啟檔案總管(&M)"
 
-#: AbsoluteFile.py:605
+#: AbsoluteFile.py:613
 msgid "Open all {count} files in category '{category}'?"
 msgstr "是否要開啟類別 '{category}' 中的所有 {count} 個檔案？"
 
-#: AbsoluteFolder.py:771
+#: AbsoluteFolder.py:784
 msgid "Open all {count} folders in category '{category}'?"
 msgstr "是否要開啟類別 '{category}' 中的所有 {count} 個資料夾？"
 
-#: AbsoluteFile.py:470
-#: AbsoluteFile.py:491
-#: AbsoluteFolder.py:509
-#: AbsoluteFolder.py:521
-#: AbsoluteFolder.py:564
+#: AbsoluteFile.py:474
+#: AbsoluteFile.py:495
+#: AbsoluteFolder.py:513
+#: AbsoluteFolder.py:525
+#: AbsoluteFolder.py:572
 msgid "Path"
 msgstr "路徑"
 
-#: AbsoluteFile.py:890
-#: AbsoluteFolder.py:1004
+#: AbsoluteFile.py:934
+#: AbsoluteFolder.py:1049
 msgid "Pin to top"
 msgstr "釘選置頂"
 
-#: AbsoluteFile.py:787
-#: AbsoluteFolder.py:887
+#: AbsoluteFile.py:831
+#: AbsoluteFolder.py:932
 msgid "Please select a category first."
 msgstr "請先選取一個分類。"
 
-#: AbsoluteFile.py:454
+#: AbsoluteFile.py:458
 msgid "Recent Files"
 msgstr "最近的檔案"
 
-#: AbsoluteFolder.py:493
+#: AbsoluteFolder.py:497
 msgid "Recent Folders"
 msgstr "最近的資料夾"
 
-#: AbsoluteFolder.py:555
+#: AbsoluteFolder.py:563
 msgid "Remember and open folders automatically on restart"
 msgstr "重新啟動時自動記住並開啟資料夾"
 
-#: AbsoluteFile.py:918
+#: AbsoluteFile.py:962
 msgid "Remove from Recent"
 msgstr "從最近中移除"
 
-#: AbsoluteFolder.py:659
+#: AbsoluteFolder.py:668
 msgid "Remove {} from auto-open list?"
 msgstr "從自動開啟清單中移除 {}？"
 
-#: AbsoluteFile.py:933
+#: AbsoluteFile.py:977
 msgid "Remove {} from recent list?"
 msgstr "從最近清單中移除 {}？"
 
-#: AbsoluteFile.py:839
-#: AbsoluteFolder.py:973
+#: AbsoluteFile.py:883
+#: AbsoluteFolder.py:1018
 msgid "Remove {}?"
 msgstr "移除 {}？"
 
-#: AbsoluteFile.py:813
-#: AbsoluteFolder.py:947
+#: AbsoluteFile.py:857
+#: AbsoluteFolder.py:992
 msgid "Rename"
 msgstr "重新命名"
 
-#: AbsoluteFile.py:885
+#: AbsoluteFile.py:929
 msgid "Run as Administrator"
 msgstr "以管理員身分執行"
 
-#: AbsoluteFile.py:453
+#: AbsoluteFile.py:457
 msgid "Saved Files"
 msgstr "已儲存的檔案"
 
-#: AbsoluteFolder.py:492
+#: AbsoluteFolder.py:496
 msgid "Saved Folders"
 msgstr "已儲存的資料夾"
 
-#: AbsoluteFile.py:459
-#: AbsoluteFile.py:485
-#: AbsoluteFolder.py:498
-#: AbsoluteFolder.py:515
+#: AbsoluteFile.py:463
+#: AbsoluteFile.py:489
+#: AbsoluteFolder.py:502
+#: AbsoluteFolder.py:519
 msgid "Search:"
 msgstr "搜尋："
 
-#: AbsoluteFile.py:674
-#: AbsoluteFolder.py:844
+#: AbsoluteFile.py:502
+#: AbsoluteFolder.py:547
+msgid "Show Pi&n"
+msgstr "顯示釘選(&n)"
+
+#: AbsoluteFile.py:725
+#: AbsoluteFolder.py:899
+msgid "Show Pin checked"
+msgstr "已勾選顯示釘選"
+
+#: AbsoluteFile.py:725
+#: AbsoluteFolder.py:899
+msgid "Show Pin not checked"
+msgstr "未勾選顯示釘選"
+
+#: AbsoluteFile.py:682
+#: AbsoluteFolder.py:857
 msgid "The 'All' category cannot be deleted."
 msgstr "無法刪除「全部」類別。"
 
-#: AbsoluteFile.py:647
-#: AbsoluteFolder.py:817
+#: AbsoluteFile.py:655
+#: AbsoluteFolder.py:830
 msgid "The 'All' category cannot be renamed."
 msgstr "無法重新命名「全部」類別。"
 
-#: AbsoluteFile.py:795
-#: AbsoluteFile.py:818
-#: AbsoluteFolder.py:895
-#: AbsoluteFolder.py:952
+#: AbsoluteFile.py:839
+#: AbsoluteFile.py:862
+#: AbsoluteFolder.py:940
+#: AbsoluteFolder.py:997
 msgid "This name already exists in this category."
 msgstr "此名稱在此類別中已經存在。"
 
-#: AbsoluteFile.py:890
-#: AbsoluteFolder.py:1004
+#: AbsoluteFile.py:934
+#: AbsoluteFolder.py:1049
 msgid "Unpin"
 msgstr "取消釘選"
 
@@ -333,15 +362,20 @@ msgstr "取消釘選"
 msgid "maximized"
 msgstr "最大化"
 
-#: AbsoluteFile.py:741
+#: AbsoluteFile.py:719
+#: AbsoluteFolder.py:893
+msgid "pin"
+msgstr "釘選"
+
+#: AbsoluteFile.py:783
 msgid "{0} files found"
 msgstr "找到 {0} 個檔案"
 
-#: AbsoluteFolder.py:706
+#: AbsoluteFolder.py:717
 msgid "{0} folders found"
 msgstr "找到 {0} 個資料夾"
 
-#: AbsoluteFile.py:739
-#: AbsoluteFolder.py:704
+#: AbsoluteFile.py:781
+#: AbsoluteFolder.py:715
 msgid "{0} matches found"
 msgstr "找到 {0} 個符合項"

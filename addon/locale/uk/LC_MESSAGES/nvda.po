@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: AbsoluteFileAndFolder 2026.11.0\n"
+"Project-Id-Version: AbsoluteFileAndFolder 2027.1.0\n"
 "Report-Msgid-Bugs-To: chaicm75@gmail.com\n"
-"POT-Creation-Date: 2026-10-30 06:42+0700\n"
+"POT-Creation-Date: 2026-12-12 15:14+0700\n"
 "PO-Revision-Date: \n"
 "Last-Translator: chaiBot and Malee Yamazaki\n"
 "Language-Team: Ukrainian\n"
@@ -12,47 +12,47 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: ChaiBot Addon\n"
 
-#: AbsoluteFile.py:474
-#: AbsoluteFolder.py:528
+#: AbsoluteFile.py:478
+#: AbsoluteFolder.py:532
 msgid "&Add"
 msgstr "&Додати"
 
-#: AbsoluteFile.py:584
-#: AbsoluteFolder.py:750
+#: AbsoluteFile.py:592
+#: AbsoluteFolder.py:763
 msgid "&Add Category"
 msgstr "Дода&ти категорію"
 
-#: AbsoluteFile.py:586
-#: AbsoluteFolder.py:752
+#: AbsoluteFile.py:594
+#: AbsoluteFolder.py:765
 msgid "&Delete Category"
 msgstr "Видалити категорі&ю"
 
-#: AbsoluteFile.py:475
-#: AbsoluteFolder.py:530
+#: AbsoluteFile.py:479
+#: AbsoluteFolder.py:534
 msgid "&Edit"
 msgstr "&Змінити"
 
-#: AbsoluteFile.py:585
-#: AbsoluteFolder.py:751
+#: AbsoluteFile.py:593
+#: AbsoluteFolder.py:764
 msgid "&Edit Category"
 msgstr "&Змінити категорію"
 
-#: AbsoluteFile.py:913
-#: AbsoluteFolder.py:1026
+#: AbsoluteFile.py:957
+#: AbsoluteFolder.py:1071
 msgid "&Move to category"
 msgstr "Перемісти&ти до категорії"
 
-#: AbsoluteFile.py:506
-#: AbsoluteFolder.py:529
+#: AbsoluteFile.py:513
+#: AbsoluteFolder.py:533
 msgid "&Open"
 msgstr "&Відкрити"
 
-#: AbsoluteFile.py:476
-#: AbsoluteFolder.py:531
+#: AbsoluteFile.py:480
+#: AbsoluteFolder.py:535
 msgid "&Remove"
 msgstr "&Видалити"
 
-#: AbsoluteFolder.py:539
+#: AbsoluteFolder.py:543
 msgid "&Show paths"
 msgstr "&Показати шляхи"
 
@@ -69,154 +69,168 @@ msgstr "Абсолютні файли"
 msgid "Absolute Folders"
 msgstr "Абсолютні папки"
 
-#: AbsoluteFile.py:677
+#: AbsoluteFile.py:685
 msgid "Are you sure you want to delete category '{}' and all its files?"
 msgstr "Ви дійсно хочете видалити категорію '{}' та всі її файли?"
 
-#: AbsoluteFolder.py:847
+#: AbsoluteFolder.py:860
 msgid "Are you sure you want to delete category '{}' and all its folders?"
 msgstr "Ви дійсно хочете видалити категорію '{}' та всі її папки?"
 
-#: AbsoluteFile.py:498
-#: AbsoluteFolder.py:547
+#: AbsoluteFile.py:505
+#: AbsoluteFolder.py:555
 msgid "Ascending, a-z"
 msgstr "За зростанням, a-z"
 
-#: AbsoluteFile.py:663
-#: AbsoluteFolder.py:833
+#: AbsoluteFile.py:1013
+#: AbsoluteFile.py:1025
+#: AbsoluteFolder.py:1115
+#: AbsoluteFolder.py:1127
+msgid "Cannot move down."
+msgstr "Неможливо перемістити вниз."
+
+#: AbsoluteFile.py:1013
+#: AbsoluteFile.py:1025
+#: AbsoluteFolder.py:1115
+#: AbsoluteFolder.py:1127
+msgid "Cannot move up."
+msgstr "Неможливо перемістити вгору."
+
+#: AbsoluteFile.py:671
+#: AbsoluteFolder.py:846
 msgid "Category '{}' already exists or invalid."
 msgstr "Категорія '{}' вже існує або є некоректною."
 
-#: AbsoluteFile.py:636
-#: AbsoluteFolder.py:806
+#: AbsoluteFile.py:644
+#: AbsoluteFolder.py:819
 msgid "Category already exists or invalid."
 msgstr "Категорія вже існує або є некоректною."
 
-#: AbsoluteFile.py:464
-#: AbsoluteFolder.py:503
+#: AbsoluteFile.py:468
+#: AbsoluteFolder.py:507
 msgid "Category:"
 msgstr "Категорія:"
 
-#: AbsoluteFile.py:493
-#: AbsoluteFolder.py:523
+#: AbsoluteFile.py:497
+#: AbsoluteFolder.py:527
 msgid "Clear History"
 msgstr "Очистити історію"
 
-#: AbsoluteFile.py:849
-#: AbsoluteFolder.py:1080
+#: AbsoluteFile.py:893
+#: AbsoluteFolder.py:1131
 msgid "Clear history?"
 msgstr "Очистити історію?"
 
-#: AbsoluteFile.py:498
-#: AbsoluteFolder.py:547
+#: AbsoluteFile.py:505
+#: AbsoluteFolder.py:555
 msgid "Custom order"
 msgstr "Користувацький порядок"
 
-#: AbsoluteFile.py:895
-#: AbsoluteFolder.py:640
-#: AbsoluteFolder.py:1008
+#: AbsoluteFile.py:939
+#: AbsoluteFolder.py:649
+#: AbsoluteFolder.py:1053
 msgid "Delete"
 msgstr "Видалити"
 
-#: AbsoluteFile.py:498
-#: AbsoluteFolder.py:547
+#: AbsoluteFile.py:505
+#: AbsoluteFolder.py:555
 msgid "Descending z-a"
 msgstr "За спаданням, z-a"
 
-#: AbsoluteFile.py:894
-#: AbsoluteFolder.py:1007
+#: AbsoluteFile.py:938
+#: AbsoluteFolder.py:1052
 msgid "Edit"
 msgstr "Змінити"
 
-#: AbsoluteFile.py:790
-#: AbsoluteFolder.py:890
+#: AbsoluteFile.py:834
+#: AbsoluteFolder.py:935
 msgid "Enter display name"
 msgstr "Введіть відображуване ім'я"
 
-#: AbsoluteFile.py:625
-#: AbsoluteFolder.py:795
+#: AbsoluteFile.py:633
+#: AbsoluteFolder.py:808
 msgid "Enter new category name:"
 msgstr "Введіть нову назву категорії:"
 
-#: AbsoluteFile.py:650
-#: AbsoluteFolder.py:820
+#: AbsoluteFile.py:658
+#: AbsoluteFolder.py:833
 msgid "Enter new name for category '{}':"
 msgstr "Введіть нову назву для категорії '{}':"
 
-#: AbsoluteFile.py:685
-#: AbsoluteFolder.py:855
+#: AbsoluteFile.py:693
+#: AbsoluteFolder.py:868
 msgid "Failed to delete category."
 msgstr "Не вдалося видалити категорію."
 
-#: AbsoluteFile.py:702
+#: AbsoluteFile.py:710
 msgid "Failed to move file. It may already exist in the target category."
 msgstr "Не вдалося перемістити файл. Можливо, він уже існує в цільовій категорії."
 
-#: AbsoluteFolder.py:871
+#: AbsoluteFolder.py:884
 msgid "Failed to move folder. It may already exist in the target category."
 msgstr "Не вдалося перемістити папку. Можливо, вона вже існує в цільовій категорії."
 
-#: AbsoluteFile.py:490
+#: AbsoluteFile.py:494
 msgid "File Name"
 msgstr "Ім'я файлу"
 
-#: AbsoluteFile.py:444
+#: AbsoluteFile.py:448
 msgid "Filter Type:"
 msgstr "Тип фільтра:"
 
-#: AbsoluteFolder.py:520
-#: AbsoluteFolder.py:563
+#: AbsoluteFolder.py:524
+#: AbsoluteFolder.py:571
 msgid "Folder Name"
 msgstr "Ім'я папки"
 
-#: AbsoluteFile.py:900
-#: AbsoluteFolder.py:1013
-msgid "Move Down"
-msgstr "Перемістити вниз"
+#: AbsoluteFile.py:944
+#: AbsoluteFolder.py:1058
+msgid "Move Down (Shift+Down Arrow)"
+msgstr "Перемістити вниз (Shift+стрілка вниз)"
 
-#: AbsoluteFile.py:899
-#: AbsoluteFolder.py:1012
-msgid "Move Up"
-msgstr "Перемістити вгору"
+#: AbsoluteFile.py:943
+#: AbsoluteFolder.py:1057
+msgid "Move Up (Shift+Up Arrow)"
+msgstr "Перемістити вгору (Shift+стрілка вгору)"
 
-#: AbsoluteFile.py:469
-#: AbsoluteFolder.py:508
+#: AbsoluteFile.py:473
+#: AbsoluteFolder.py:512
 msgid "Name"
 msgstr "Ім'я"
 
-#: AbsoluteFile.py:644
-#: AbsoluteFile.py:671
-#: AbsoluteFolder.py:814
-#: AbsoluteFolder.py:841
+#: AbsoluteFile.py:652
+#: AbsoluteFile.py:679
+#: AbsoluteFolder.py:827
+#: AbsoluteFolder.py:854
 msgid "No category selected."
 msgstr "Категорію не вибрано."
 
-#: AbsoluteFile.py:783
+#: AbsoluteFile.py:827
 msgid "No file selected in Explorer to add."
 msgstr "У Провіднику не вибрано файл для додавання."
 
-#: AbsoluteFile.py:602
+#: AbsoluteFile.py:610
 msgid "No files to open in this category."
 msgstr "У цій категорії немає файлів для відкриття."
 
-#: AbsoluteFolder.py:883
+#: AbsoluteFolder.py:928
 msgid "No folder selected in Explorer to add."
 msgstr "У Провіднику не вибрано папку для додавання."
 
-#: AbsoluteFolder.py:768
+#: AbsoluteFolder.py:781
 msgid "No folders to open in this category."
 msgstr "У ціій категорії немає папок для відкриття."
 
-#: AbsoluteFile.py:911
-#: AbsoluteFolder.py:1024
+#: AbsoluteFile.py:955
+#: AbsoluteFolder.py:1069
 msgid "No other categories"
 msgstr "Немає інших категорій"
 
-#: AbsoluteFile.py:588
+#: AbsoluteFile.py:596
 msgid "Open &All Files in Category"
 msgstr "Відкрити в&сі файли в категорії"
 
-#: AbsoluteFolder.py:754
+#: AbsoluteFolder.py:767
 msgid "Open &All Folders in Category"
 msgstr "Відкрити в&сі папки в категорії"
 
@@ -224,108 +238,123 @@ msgstr "Відкрити в&сі папки в категорії"
 msgid "Open Absolute Folders (single tap) or Absolute Files (double tap). If the target dialog is already open, brings it to the front instead of reopening it."
 msgstr "Відкриття абсолютних папок (одинарне натискання) або абсолютних файлів (подвійне натискання). Якщо цільове вікно вже відкрите, воно виводиться на передній план замість повторного відкриття."
 
-#: AbsoluteFolder.py:543
+#: AbsoluteFolder.py:551
 msgid "Open Explorer &maximized"
 msgstr "Відкрити Провідник &розгорнутим"
 
-#: AbsoluteFile.py:605
+#: AbsoluteFile.py:613
 msgid "Open all {count} files in category '{category}'?"
 msgstr "Відкрити всі файли ({count}) у категорії \"{category}\"?"
 
-#: AbsoluteFolder.py:771
+#: AbsoluteFolder.py:784
 msgid "Open all {count} folders in category '{category}'?"
 msgstr "Відкрити всі папки ({count}) у категорії \"{category}\"?"
 
-#: AbsoluteFile.py:470
-#: AbsoluteFile.py:491
-#: AbsoluteFolder.py:509
-#: AbsoluteFolder.py:521
-#: AbsoluteFolder.py:564
+#: AbsoluteFile.py:474
+#: AbsoluteFile.py:495
+#: AbsoluteFolder.py:513
+#: AbsoluteFolder.py:525
+#: AbsoluteFolder.py:572
 msgid "Path"
 msgstr "Шлях"
 
-#: AbsoluteFile.py:890
-#: AbsoluteFolder.py:1004
+#: AbsoluteFile.py:934
+#: AbsoluteFolder.py:1049
 msgid "Pin to top"
 msgstr "Закріпити вгорі"
 
-#: AbsoluteFile.py:787
-#: AbsoluteFolder.py:887
+#: AbsoluteFile.py:831
+#: AbsoluteFolder.py:932
 msgid "Please select a category first."
 msgstr "Будь ласка, спочатку виберіть категорію."
 
-#: AbsoluteFile.py:454
+#: AbsoluteFile.py:458
 msgid "Recent Files"
 msgstr "Недавні файли"
 
-#: AbsoluteFolder.py:493
+#: AbsoluteFolder.py:497
 msgid "Recent Folders"
 msgstr "Недавні папки"
 
-#: AbsoluteFolder.py:555
+#: AbsoluteFolder.py:563
 msgid "Remember and open folders automatically on restart"
 msgstr "Запам'ятовувати та автоматично відкривати папки при перезапуску"
 
-#: AbsoluteFile.py:918
+#: AbsoluteFile.py:962
 msgid "Remove from Recent"
 msgstr "Видалити з недавніх"
 
-#: AbsoluteFolder.py:659
+#: AbsoluteFolder.py:668
 msgid "Remove {} from auto-open list?"
 msgstr "Видалити {} зі списку автовідкриття?"
 
-#: AbsoluteFile.py:933
+#: AbsoluteFile.py:977
 msgid "Remove {} from recent list?"
 msgstr "Видалити {} зі списку недавніх?"
 
-#: AbsoluteFile.py:839
-#: AbsoluteFolder.py:973
+#: AbsoluteFile.py:883
+#: AbsoluteFolder.py:1018
 msgid "Remove {}?"
 msgstr "Видалити {}?"
 
-#: AbsoluteFile.py:813
-#: AbsoluteFolder.py:947
+#: AbsoluteFile.py:857
+#: AbsoluteFolder.py:992
 msgid "Rename"
 msgstr "Перейменувати"
 
-#: AbsoluteFile.py:885
+#: AbsoluteFile.py:929
 msgid "Run as Administrator"
 msgstr "Запустити від імені адміністратора"
 
-#: AbsoluteFile.py:453
+#: AbsoluteFile.py:457
 msgid "Saved Files"
 msgstr "Збережені файли"
 
-#: AbsoluteFolder.py:492
+#: AbsoluteFolder.py:496
 msgid "Saved Folders"
 msgstr "Збережені папки"
 
-#: AbsoluteFile.py:459
-#: AbsoluteFile.py:485
-#: AbsoluteFolder.py:498
-#: AbsoluteFolder.py:515
+#: AbsoluteFile.py:463
+#: AbsoluteFile.py:489
+#: AbsoluteFolder.py:502
+#: AbsoluteFolder.py:519
 msgid "Search:"
 msgstr "Пошук:"
 
-#: AbsoluteFile.py:674
-#: AbsoluteFolder.py:844
+#: AbsoluteFile.py:502
+#: AbsoluteFolder.py:547
+msgid "Show Pi&n"
+msgstr "По&казати закріплення"
+
+#: AbsoluteFile.py:725
+#: AbsoluteFolder.py:899
+msgid "Show Pin checked"
+msgstr "Показати закріплення, прапорець встановлено"
+
+#: AbsoluteFile.py:725
+#: AbsoluteFolder.py:899
+msgid "Show Pin not checked"
+msgstr "Показати закріплення, прапорець не встановлено"
+
+#: AbsoluteFile.py:682
+#: AbsoluteFolder.py:857
 msgid "The 'All' category cannot be deleted."
 msgstr "Категорію «Усі» не можна видалити."
 
-#: AbsoluteFile.py:647
-#: AbsoluteFolder.py:817
+#: AbsoluteFile.py:655
+#: AbsoluteFolder.py:830
 msgid "The 'All' category cannot be renamed."
 msgstr "Категорію «Усі» не можна перейменувати."
 
-#: AbsoluteFile.py:795
-#: AbsoluteFile.py:818
-#: AbsoluteFolder.py:895
-#: AbsoluteFolder.py:952
+#: AbsoluteFile.py:839
+#: AbsoluteFile.py:862
+#: AbsoluteFolder.py:940
+#: AbsoluteFolder.py:997
 msgid "This name already exists in this category."
 msgstr "Таке ім'я вже існує в цій категорії."
 
-#: AbsoluteFile.py:890
-#: AbsoluteFolder.py:1004
+#: AbsoluteFile.py:934
+#: AbsoluteFolder.py:1049
 msgid "Unpin"
 msgstr "Відкріпити"
 
@@ -333,15 +362,20 @@ msgstr "Відкріпити"
 msgid "maximized"
 msgstr "розгорнуто"
 
-#: AbsoluteFile.py:741
+#: AbsoluteFile.py:719
+#: AbsoluteFolder.py:893
+msgid "pin"
+msgstr "закріпити"
+
+#: AbsoluteFile.py:783
 msgid "{0} files found"
 msgstr "Знайдено файлів: {0}"
 
-#: AbsoluteFolder.py:706
+#: AbsoluteFolder.py:717
 msgid "{0} folders found"
 msgstr "Знайдено папок: {0}"
 
-#: AbsoluteFile.py:739
-#: AbsoluteFolder.py:704
+#: AbsoluteFile.py:781
+#: AbsoluteFolder.py:715
 msgid "{0} matches found"
 msgstr "Знайдено збігів: {0}"

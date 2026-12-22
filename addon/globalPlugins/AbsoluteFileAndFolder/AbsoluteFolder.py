@@ -77,6 +77,7 @@ class AbsoluteFolderManager:
 		self._pinned = {}
 		self._lastCategory = DEFAULT_CATEGORY
 		self._showPath = False
+		self._showPin = True
 		self._sortMode = "UPPERCASE"
 		self._newFolder = ""
 		self._autoLoadLastFolder = False
@@ -186,6 +187,7 @@ class AbsoluteFolderManager:
 			self._lastCategory = data.get("lastCategory", DEFAULT_CATEGORY)
 		self._sortMode = data.get("sortMode", "UPPERCASE")
 		self._showPath = data.get("showPath", False)
+		self._showPin = data.get("showPin", True) is not False
 		self._autoLoadLastFolder = data.get("autoLoadLastFolder", False)
 		self._openMaximized = bool(data.get("openMaximized", True))
 		self._lastOpenedFolders = data.get("lastOpenedFolders", [])
@@ -211,6 +213,7 @@ class AbsoluteFolderManager:
 			"pinned": {cat: list(ids) for cat, ids in self._pinned.items()},
 			"lastCategory": self._lastCategory,
 			"showPath": self._showPath,
+			"showPin": self._showPin,
 			"autoLoadLastFolder": self._autoLoadLastFolder,
 			"openMaximized": self._openMaximized,
 			"lastOpenedFolders": self._lastOpenedFolders,
@@ -362,6 +365,7 @@ class AbsoluteFolderManager:
 
 class AbsoluteFoldersDialog(wx.Dialog):
 	_activeInstance = None
+	_savedNames = []
 
 	def __init__(self, parent, manager):
 		style = wx.DEFAULT_DIALOG_STYLE | wx.RESIZE_BORDER | wx.MAXIMIZE_BOX | wx.STAY_ON_TOP
@@ -540,6 +544,10 @@ class AbsoluteFoldersDialog(wx.Dialog):
 		self.chkShowPath.SetValue(self.manager._showPath)
 		optionsSizer.Add(self.chkShowPath, 0, wx.ALL | wx.ALIGN_CENTER_VERTICAL, 5)
 
+		self.chkShowPin = wx.CheckBox(self, label=_("Show Pi&n"))
+		self.chkShowPin.SetValue(self.manager._showPin)
+		optionsSizer.Add(self.chkShowPin, 0, wx.ALL | wx.ALIGN_CENTER_VERTICAL, 5)
+
 		self.chkOpenMaximized = wx.CheckBox(self, label=_("Open Explorer &maximized"))
 		self.chkOpenMaximized.SetValue(self.manager._openMaximized)
 		optionsSizer.Add(self.chkOpenMaximized, 0, wx.ALL | wx.ALIGN_CENTER_VERTICAL, 5)
@@ -587,6 +595,7 @@ class AbsoluteFoldersDialog(wx.Dialog):
 		self.searchRecent.Bind(wx.EVT_TEXT, self.onSearchTextChanged)
 		self.tabs.Bind(wx.EVT_NOTEBOOK_PAGE_CHANGED, self.onTabChanged)
 		self.chkShowPath.Bind(wx.EVT_CHECKBOX, self.onShowPathChanged)
+		self.chkShowPin.Bind(wx.EVT_CHECKBOX, self.onShowPinChanged)
 		self.chkOpenMaximized.Bind(wx.EVT_CHECKBOX, self.onOpenMaximizedChanged)
 		self.sortCombo.Bind(wx.EVT_COMBOBOX, self.onSortChanged)
 		self.btnAdd.Bind(wx.EVT_BUTTON, self.onAdd)
@@ -678,6 +687,8 @@ class AbsoluteFoldersDialog(wx.Dialog):
 			self._stop_timer()
 			self.Close()
 			return
+		elif evt.GetModifiers() == wx.MOD_ALT and evt.GetKeyCode() == ord("N"):
+			self._toggleShowPin()
 		else:
 			evt.Skip()
 		self._reset_timer()
@@ -712,6 +723,8 @@ class AbsoluteFoldersDialog(wx.Dialog):
 		if evt.GetKeyCode() == wx.WXK_DELETE:
 			if self.tabs.GetSelection() == 0:
 				self.onRemove(None)
+		elif evt.GetModifiers() == wx.MOD_SHIFT and evt.GetKeyCode() in (wx.WXK_UP, wx.WXK_DOWN) and self._moveSelectedByKey(evt, evt.GetKeyCode()):
+			pass
 		else:
 			evt.Skip()
 
@@ -860,7 +873,7 @@ class AbsoluteFoldersDialog(wx.Dialog):
 		idx = self.listSaved.GetFirstSelected()
 		if idx == -1:
 			return
-		name = self.listSaved.GetItemText(idx, 0)
+		name = self._savedNameAt(idx)
 		if self.manager.move_item_to_category(self.currentCategory, name, new_category):
 			self.categoryCombo.SetStringSelection(new_category)
 			self.currentCategory = new_category
@@ -870,9 +883,41 @@ class AbsoluteFoldersDialog(wx.Dialog):
 		else:
 			gui.messageBox(_("Failed to move folder. It may already exist in the target category."), TITLE, wx.OK | wx.ICON_ERROR)
 
+	def _savedNameAt(self, idx):
+		if 0 <= idx < len(self._savedNames):
+			return self._savedNames[idx]
+		return ""
+
+	def _pinLabel(self, name, pinnedSet):
+		if self.manager._showPin and name in pinnedSet:
+			return f"{name}, {_('pin')}"
+		return name
+
+	def _toggleShowPin(self):
+		self.chkShowPin.SetValue(not self.chkShowPin.GetValue())
+		self.onShowPinChanged(None)
+		ui.message(_("Show Pin checked") if self.chkShowPin.GetValue() else _("Show Pin not checked"))
+
+	def onShowPinChanged(self, evt):
+		self._reset_timer()
+		self.manager._showPin = self.chkShowPin.GetValue()
+		self.manager.saveConfig()
+		self.updateFiles(selectName=self._savedNameAt(self.listSaved.GetFirstSelected()))
+
+	def _moveSelectedByKey(self, evt, key):
+		if self.tabs.GetSelection() != 0 or evt.GetEventObject() is not self.listSaved:
+			return False
+		if self.manager._sortMode != "CUSTOM":
+			return False
+		name = self._savedNameAt(self.listSaved.GetFirstSelected())
+		if not name:
+			return False
+		self.moveItem(name, -1 if key == wx.WXK_UP else 1)
+		return True
+
 	def _select_by_name(self, name):
 		for i in range(self.listSaved.GetItemCount()):
-			if self.listSaved.GetItemText(i, 0) == name:
+			if self._savedNameAt(i) == name:
 				self.listSaved.Select(i)
 				self.listSaved.Focus(i)
 				return
@@ -911,7 +956,7 @@ class AbsoluteFoldersDialog(wx.Dialog):
 			idx = lst.GetFirstSelected()
 			if idx == -1:
 				return
-			name = lst.GetItemText(idx, 0)
+			name = self._savedNameAt(idx)
 			path = self.manager._categories.get(self.currentCategory, {}).get(name)
 		else:
 			lst = self.listRecent
@@ -942,7 +987,7 @@ class AbsoluteFoldersDialog(wx.Dialog):
 		idx = self.listSaved.GetFirstSelected()
 		if idx == -1:
 			return
-		oldName = self.listSaved.GetItemText(idx, 0)
+		oldName = self._savedNameAt(idx)
 		category = self.currentCategory
 		dlg = wx.TextEntryDialog(self, _("Rename"), TITLE, oldName)
 		if dlg.ShowModal() == wx.ID_OK:
@@ -968,7 +1013,7 @@ class AbsoluteFoldersDialog(wx.Dialog):
 		idx = self.listSaved.GetFirstSelected()
 		if idx == -1:
 			return
-		name = self.listSaved.GetItemText(idx, 0)
+		name = self._savedNameAt(idx)
 		category = self.currentCategory
 		if gui.messageBox(_("Remove {}?").format(name), TITLE, wx.YES_NO) == wx.YES:
 			path = self.manager._categories[category].get(name)
@@ -997,7 +1042,7 @@ class AbsoluteFoldersDialog(wx.Dialog):
 			self._reset_timer()
 			return
 
-		name = self.listSaved.GetItemText(idx, 0)
+		name = self._savedNameAt(idx)
 		category = self.currentCategory
 		menu = wx.Menu()
 
@@ -1009,8 +1054,8 @@ class AbsoluteFoldersDialog(wx.Dialog):
 
 		if self.manager._sortMode == "CUSTOM":
 			menu.AppendSeparator()
-			itemUp = menu.Append(wx.ID_ANY, _("Move Up"))
-			itemDown = menu.Append(wx.ID_ANY, _("Move Down"))
+			itemUp = menu.Append(wx.ID_ANY, _("Move Up (Shift+Up Arrow)"))
+			itemDown = menu.Append(wx.ID_ANY, _("Move Down (Shift+Down Arrow)"))
 			self.Bind(wx.EVT_MENU, lambda e: self.moveItem(name, -1), itemUp)
 			self.Bind(wx.EVT_MENU, lambda e: self.moveItem(name, 1), itemDown)
 
@@ -1046,7 +1091,7 @@ class AbsoluteFoldersDialog(wx.Dialog):
 		else:
 			self.manager._pinned[category].add(name)
 		self.manager.saveConfig()
-		self.updateFiles()
+		self.updateFiles(selectName=name)
 
 	def moveItem(self, targetName, direction):
 		self._reset_timer()
@@ -1065,15 +1110,21 @@ class AbsoluteFoldersDialog(wx.Dialog):
 				pinnedList[currentIndex], pinnedList[newIndex] = pinnedList[newIndex], pinnedList[currentIndex]
 				self.manager._order[category] = pinnedList + unpinnedList
 				self.manager.saveConfig()
-				self.updateFiles(newIndex)
+				self.updateFiles(selectName=targetName)
+			else:
+				ui.message(_("Cannot move up.") if direction < 0 else _("Cannot move down."))
 		else:
+			if targetName not in unpinnedList:
+				return
 			currentIndex = unpinnedList.index(targetName)
 			newIndex = currentIndex + direction
 			if 0 <= newIndex < len(unpinnedList):
 				unpinnedList[currentIndex], unpinnedList[newIndex] = unpinnedList[newIndex], unpinnedList[currentIndex]
 				self.manager._order[category] = pinnedList + unpinnedList
 				self.manager.saveConfig()
-				self.updateFiles(len(pinnedList) + newIndex)
+				self.updateFiles(selectName=targetName)
+			else:
+				ui.message(_("Cannot move up.") if direction < 0 else _("Cannot move down."))
 
 	def onClearRecent(self, evt):
 		self._reset_timer()
@@ -1082,7 +1133,7 @@ class AbsoluteFoldersDialog(wx.Dialog):
 			self.manager.saveConfig()
 			self.updateFiles()
 
-	def updateFiles(self, selectIdx=0):
+	def updateFiles(self, selectIdx=0, selectName=None):
 		self.listSaved.DeleteAllItems()
 		self.listRecent.DeleteAllItems()
 		searchText = (self.searchSaved.GetValue() if self.tabs.GetSelection() == 0 else self.searchRecent.GetValue()).strip().lower()
@@ -1099,16 +1150,22 @@ class AbsoluteFoldersDialog(wx.Dialog):
 				unpinned.sort(key=lambda x: x.lower(), reverse=True)
 			items = pinned + unpinned
 			count = 0
+			savedNames = []
 			for name in items:
 				if searchText and searchText not in name.lower():
 					continue
-				self.listSaved.InsertItem(count, name)
+				self.listSaved.InsertItem(count, self._pinLabel(name, pinnedSet))
+				savedNames.append(name)
 				if self.manager._showPath:
 					self.listSaved.SetItem(count, 1, files[name])
 				count += 1
+			self._savedNames = savedNames
+			if selectName in savedNames:
+				selectIdx = savedNames.index(selectName)
 			if self.listSaved.GetItemCount() > 0 and selectIdx < self.listSaved.GetItemCount():
 				self.listSaved.Select(selectIdx)
 				self.listSaved.Focus(selectIdx)
+				self.listSaved.EnsureVisible(selectIdx)
 			has_selection = self.listSaved.GetFirstSelected() != -1
 			self.btnEdit.Enable(has_selection)
 			self.btnRemove.Enable(has_selection)

@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: AbsoluteFileAndFolder 2026.11.0\n"
+"Project-Id-Version: AbsoluteFileAndFolder 2027.1.0\n"
 "Report-Msgid-Bugs-To: chaicm75@gmail.com\n"
-"POT-Creation-Date: 2026-10-30 06:42+0700\n"
+"POT-Creation-Date: 2026-12-12 15:14+0700\n"
 "PO-Revision-Date: \n"
 "Last-Translator: chaiBot and Malee Yamazaki\n"
 "Language-Team: English\n"
@@ -12,47 +12,47 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: ChaiBot Addon\n"
 
-#: AbsoluteFile.py:474
-#: AbsoluteFolder.py:528
+#: AbsoluteFile.py:478
+#: AbsoluteFolder.py:532
 msgid "&Add"
 msgstr "&Add"
 
-#: AbsoluteFile.py:584
-#: AbsoluteFolder.py:750
+#: AbsoluteFile.py:592
+#: AbsoluteFolder.py:763
 msgid "&Add Category"
 msgstr "&Add Category"
 
-#: AbsoluteFile.py:586
-#: AbsoluteFolder.py:752
+#: AbsoluteFile.py:594
+#: AbsoluteFolder.py:765
 msgid "&Delete Category"
 msgstr "&Delete Category"
 
-#: AbsoluteFile.py:475
-#: AbsoluteFolder.py:530
+#: AbsoluteFile.py:479
+#: AbsoluteFolder.py:534
 msgid "&Edit"
 msgstr "&Edit"
 
-#: AbsoluteFile.py:585
-#: AbsoluteFolder.py:751
+#: AbsoluteFile.py:593
+#: AbsoluteFolder.py:764
 msgid "&Edit Category"
 msgstr "&Edit Category"
 
-#: AbsoluteFile.py:913
-#: AbsoluteFolder.py:1026
+#: AbsoluteFile.py:957
+#: AbsoluteFolder.py:1071
 msgid "&Move to category"
 msgstr "&Move to category"
 
-#: AbsoluteFile.py:506
-#: AbsoluteFolder.py:529
+#: AbsoluteFile.py:513
+#: AbsoluteFolder.py:533
 msgid "&Open"
 msgstr "&Open"
 
-#: AbsoluteFile.py:476
-#: AbsoluteFolder.py:531
+#: AbsoluteFile.py:480
+#: AbsoluteFolder.py:535
 msgid "&Remove"
 msgstr "&Remove"
 
-#: AbsoluteFolder.py:539
+#: AbsoluteFolder.py:543
 msgid "&Show paths"
 msgstr "&Show paths"
 
@@ -69,154 +69,168 @@ msgstr "Absolute Files"
 msgid "Absolute Folders"
 msgstr "Absolute Folders"
 
-#: AbsoluteFile.py:677
+#: AbsoluteFile.py:685
 msgid "Are you sure you want to delete category '{}' and all its files?"
 msgstr "Are you sure you want to delete category '{}' and all its files?"
 
-#: AbsoluteFolder.py:847
+#: AbsoluteFolder.py:860
 msgid "Are you sure you want to delete category '{}' and all its folders?"
 msgstr "Are you sure you want to delete category '{}' and all its folders?"
 
-#: AbsoluteFile.py:498
-#: AbsoluteFolder.py:547
+#: AbsoluteFile.py:505
+#: AbsoluteFolder.py:555
 msgid "Ascending, a-z"
 msgstr "Ascending, a-z"
 
-#: AbsoluteFile.py:663
-#: AbsoluteFolder.py:833
+#: AbsoluteFile.py:1013
+#: AbsoluteFile.py:1025
+#: AbsoluteFolder.py:1115
+#: AbsoluteFolder.py:1127
+msgid "Cannot move down."
+msgstr "Cannot move down."
+
+#: AbsoluteFile.py:1013
+#: AbsoluteFile.py:1025
+#: AbsoluteFolder.py:1115
+#: AbsoluteFolder.py:1127
+msgid "Cannot move up."
+msgstr "Cannot move up."
+
+#: AbsoluteFile.py:671
+#: AbsoluteFolder.py:846
 msgid "Category '{}' already exists or invalid."
 msgstr "Category '{}' already exists or invalid."
 
-#: AbsoluteFile.py:636
-#: AbsoluteFolder.py:806
+#: AbsoluteFile.py:644
+#: AbsoluteFolder.py:819
 msgid "Category already exists or invalid."
 msgstr "Category already exists or invalid."
 
-#: AbsoluteFile.py:464
-#: AbsoluteFolder.py:503
+#: AbsoluteFile.py:468
+#: AbsoluteFolder.py:507
 msgid "Category:"
 msgstr "Category:"
 
-#: AbsoluteFile.py:493
-#: AbsoluteFolder.py:523
+#: AbsoluteFile.py:497
+#: AbsoluteFolder.py:527
 msgid "Clear History"
 msgstr "Clear History"
 
-#: AbsoluteFile.py:849
-#: AbsoluteFolder.py:1080
+#: AbsoluteFile.py:893
+#: AbsoluteFolder.py:1131
 msgid "Clear history?"
 msgstr "Clear history?"
 
-#: AbsoluteFile.py:498
-#: AbsoluteFolder.py:547
+#: AbsoluteFile.py:505
+#: AbsoluteFolder.py:555
 msgid "Custom order"
 msgstr "Custom order"
 
-#: AbsoluteFile.py:895
-#: AbsoluteFolder.py:640
-#: AbsoluteFolder.py:1008
+#: AbsoluteFile.py:939
+#: AbsoluteFolder.py:649
+#: AbsoluteFolder.py:1053
 msgid "Delete"
 msgstr "Delete"
 
-#: AbsoluteFile.py:498
-#: AbsoluteFolder.py:547
+#: AbsoluteFile.py:505
+#: AbsoluteFolder.py:555
 msgid "Descending z-a"
 msgstr "Descending z-a"
 
-#: AbsoluteFile.py:894
-#: AbsoluteFolder.py:1007
+#: AbsoluteFile.py:938
+#: AbsoluteFolder.py:1052
 msgid "Edit"
 msgstr "Edit"
 
-#: AbsoluteFile.py:790
-#: AbsoluteFolder.py:890
+#: AbsoluteFile.py:834
+#: AbsoluteFolder.py:935
 msgid "Enter display name"
 msgstr "Enter display name"
 
-#: AbsoluteFile.py:625
-#: AbsoluteFolder.py:795
+#: AbsoluteFile.py:633
+#: AbsoluteFolder.py:808
 msgid "Enter new category name:"
 msgstr "Enter new category name:"
 
-#: AbsoluteFile.py:650
-#: AbsoluteFolder.py:820
+#: AbsoluteFile.py:658
+#: AbsoluteFolder.py:833
 msgid "Enter new name for category '{}':"
 msgstr "Enter new name for category '{}':"
 
-#: AbsoluteFile.py:685
-#: AbsoluteFolder.py:855
+#: AbsoluteFile.py:693
+#: AbsoluteFolder.py:868
 msgid "Failed to delete category."
 msgstr "Failed to delete category."
 
-#: AbsoluteFile.py:702
+#: AbsoluteFile.py:710
 msgid "Failed to move file. It may already exist in the target category."
 msgstr "Failed to move file. It may already exist in the target category."
 
-#: AbsoluteFolder.py:871
+#: AbsoluteFolder.py:884
 msgid "Failed to move folder. It may already exist in the target category."
 msgstr "Failed to move folder. It may already exist in the target category."
 
-#: AbsoluteFile.py:490
+#: AbsoluteFile.py:494
 msgid "File Name"
 msgstr "File Name"
 
-#: AbsoluteFile.py:444
+#: AbsoluteFile.py:448
 msgid "Filter Type:"
 msgstr "Filter Type:"
 
-#: AbsoluteFolder.py:520
-#: AbsoluteFolder.py:563
+#: AbsoluteFolder.py:524
+#: AbsoluteFolder.py:571
 msgid "Folder Name"
 msgstr "Folder Name"
 
-#: AbsoluteFile.py:900
-#: AbsoluteFolder.py:1013
-msgid "Move Down"
-msgstr "Move Down"
+#: AbsoluteFile.py:944
+#: AbsoluteFolder.py:1058
+msgid "Move Down (Shift+Down Arrow)"
+msgstr "Move Down (Shift+Down Arrow)"
 
-#: AbsoluteFile.py:899
-#: AbsoluteFolder.py:1012
-msgid "Move Up"
-msgstr "Move Up"
+#: AbsoluteFile.py:943
+#: AbsoluteFolder.py:1057
+msgid "Move Up (Shift+Up Arrow)"
+msgstr "Move Up (Shift+Up Arrow)"
 
-#: AbsoluteFile.py:469
-#: AbsoluteFolder.py:508
+#: AbsoluteFile.py:473
+#: AbsoluteFolder.py:512
 msgid "Name"
 msgstr "Name"
 
-#: AbsoluteFile.py:644
-#: AbsoluteFile.py:671
-#: AbsoluteFolder.py:814
-#: AbsoluteFolder.py:841
+#: AbsoluteFile.py:652
+#: AbsoluteFile.py:679
+#: AbsoluteFolder.py:827
+#: AbsoluteFolder.py:854
 msgid "No category selected."
 msgstr "No category selected."
 
-#: AbsoluteFile.py:783
+#: AbsoluteFile.py:827
 msgid "No file selected in Explorer to add."
 msgstr "No file selected in Explorer to add."
 
-#: AbsoluteFile.py:602
+#: AbsoluteFile.py:610
 msgid "No files to open in this category."
 msgstr "No files to open in this category."
 
-#: AbsoluteFolder.py:883
+#: AbsoluteFolder.py:928
 msgid "No folder selected in Explorer to add."
 msgstr "No folder selected in Explorer to add."
 
-#: AbsoluteFolder.py:768
+#: AbsoluteFolder.py:781
 msgid "No folders to open in this category."
 msgstr "No folders to open in this category."
 
-#: AbsoluteFile.py:911
-#: AbsoluteFolder.py:1024
+#: AbsoluteFile.py:955
+#: AbsoluteFolder.py:1069
 msgid "No other categories"
 msgstr "No other categories"
 
-#: AbsoluteFile.py:588
+#: AbsoluteFile.py:596
 msgid "Open &All Files in Category"
 msgstr "Open &All Files in Category"
 
-#: AbsoluteFolder.py:754
+#: AbsoluteFolder.py:767
 msgid "Open &All Folders in Category"
 msgstr "Open &All Folders in Category"
 
@@ -224,108 +238,123 @@ msgstr "Open &All Folders in Category"
 msgid "Open Absolute Folders (single tap) or Absolute Files (double tap). If the target dialog is already open, brings it to the front instead of reopening it."
 msgstr "Open Absolute Folders (single tap) or Absolute Files (double tap). If the target dialog is already open, brings it to the front instead of reopening it."
 
-#: AbsoluteFolder.py:543
+#: AbsoluteFolder.py:551
 msgid "Open Explorer &maximized"
 msgstr "Open Explorer &maximized"
 
-#: AbsoluteFile.py:605
+#: AbsoluteFile.py:613
 msgid "Open all {count} files in category '{category}'?"
 msgstr "Open all {count} files in category '{category}'?"
 
-#: AbsoluteFolder.py:771
+#: AbsoluteFolder.py:784
 msgid "Open all {count} folders in category '{category}'?"
 msgstr "Open all {count} folders in category '{category}'?"
 
-#: AbsoluteFile.py:470
-#: AbsoluteFile.py:491
-#: AbsoluteFolder.py:509
-#: AbsoluteFolder.py:521
-#: AbsoluteFolder.py:564
+#: AbsoluteFile.py:474
+#: AbsoluteFile.py:495
+#: AbsoluteFolder.py:513
+#: AbsoluteFolder.py:525
+#: AbsoluteFolder.py:572
 msgid "Path"
 msgstr "Path"
 
-#: AbsoluteFile.py:890
-#: AbsoluteFolder.py:1004
+#: AbsoluteFile.py:934
+#: AbsoluteFolder.py:1049
 msgid "Pin to top"
 msgstr "Pin to top"
 
-#: AbsoluteFile.py:787
-#: AbsoluteFolder.py:887
+#: AbsoluteFile.py:831
+#: AbsoluteFolder.py:932
 msgid "Please select a category first."
 msgstr "Please select a category first."
 
-#: AbsoluteFile.py:454
+#: AbsoluteFile.py:458
 msgid "Recent Files"
 msgstr "Recent Files"
 
-#: AbsoluteFolder.py:493
+#: AbsoluteFolder.py:497
 msgid "Recent Folders"
 msgstr "Recent Folders"
 
-#: AbsoluteFolder.py:555
+#: AbsoluteFolder.py:563
 msgid "Remember and open folders automatically on restart"
 msgstr "Remember and open folders automatically on restart"
 
-#: AbsoluteFile.py:918
+#: AbsoluteFile.py:962
 msgid "Remove from Recent"
 msgstr "Remove from Recent"
 
-#: AbsoluteFolder.py:659
+#: AbsoluteFolder.py:668
 msgid "Remove {} from auto-open list?"
 msgstr "Remove {} from auto-open list?"
 
-#: AbsoluteFile.py:933
+#: AbsoluteFile.py:977
 msgid "Remove {} from recent list?"
 msgstr "Remove {} from recent list?"
 
-#: AbsoluteFile.py:839
-#: AbsoluteFolder.py:973
+#: AbsoluteFile.py:883
+#: AbsoluteFolder.py:1018
 msgid "Remove {}?"
 msgstr "Remove {}?"
 
-#: AbsoluteFile.py:813
-#: AbsoluteFolder.py:947
+#: AbsoluteFile.py:857
+#: AbsoluteFolder.py:992
 msgid "Rename"
 msgstr "Rename"
 
-#: AbsoluteFile.py:885
+#: AbsoluteFile.py:929
 msgid "Run as Administrator"
 msgstr "Run as Administrator"
 
-#: AbsoluteFile.py:453
+#: AbsoluteFile.py:457
 msgid "Saved Files"
 msgstr "Saved Files"
 
-#: AbsoluteFolder.py:492
+#: AbsoluteFolder.py:496
 msgid "Saved Folders"
 msgstr "Saved Folders"
 
-#: AbsoluteFile.py:459
-#: AbsoluteFile.py:485
-#: AbsoluteFolder.py:498
-#: AbsoluteFolder.py:515
+#: AbsoluteFile.py:463
+#: AbsoluteFile.py:489
+#: AbsoluteFolder.py:502
+#: AbsoluteFolder.py:519
 msgid "Search:"
 msgstr "Search:"
 
-#: AbsoluteFile.py:674
-#: AbsoluteFolder.py:844
+#: AbsoluteFile.py:502
+#: AbsoluteFolder.py:547
+msgid "Show Pi&n"
+msgstr "Show Pi&n"
+
+#: AbsoluteFile.py:725
+#: AbsoluteFolder.py:899
+msgid "Show Pin checked"
+msgstr "Show Pin checked"
+
+#: AbsoluteFile.py:725
+#: AbsoluteFolder.py:899
+msgid "Show Pin not checked"
+msgstr "Show Pin not checked"
+
+#: AbsoluteFile.py:682
+#: AbsoluteFolder.py:857
 msgid "The 'All' category cannot be deleted."
 msgstr "The 'All' category cannot be deleted."
 
-#: AbsoluteFile.py:647
-#: AbsoluteFolder.py:817
+#: AbsoluteFile.py:655
+#: AbsoluteFolder.py:830
 msgid "The 'All' category cannot be renamed."
 msgstr "The 'All' category cannot be renamed."
 
-#: AbsoluteFile.py:795
-#: AbsoluteFile.py:818
-#: AbsoluteFolder.py:895
-#: AbsoluteFolder.py:952
+#: AbsoluteFile.py:839
+#: AbsoluteFile.py:862
+#: AbsoluteFolder.py:940
+#: AbsoluteFolder.py:997
 msgid "This name already exists in this category."
 msgstr "This name already exists in this category."
 
-#: AbsoluteFile.py:890
-#: AbsoluteFolder.py:1004
+#: AbsoluteFile.py:934
+#: AbsoluteFolder.py:1049
 msgid "Unpin"
 msgstr "Unpin"
 
@@ -333,15 +362,20 @@ msgstr "Unpin"
 msgid "maximized"
 msgstr "maximized"
 
-#: AbsoluteFile.py:741
+#: AbsoluteFile.py:719
+#: AbsoluteFolder.py:893
+msgid "pin"
+msgstr "pin"
+
+#: AbsoluteFile.py:783
 msgid "{0} files found"
 msgstr "{0} files found"
 
-#: AbsoluteFolder.py:706
+#: AbsoluteFolder.py:717
 msgid "{0} folders found"
 msgstr "{0} folders found"
 
-#: AbsoluteFile.py:739
-#: AbsoluteFolder.py:704
+#: AbsoluteFile.py:781
+#: AbsoluteFolder.py:715
 msgid "{0} matches found"
 msgstr "{0} matches found"
